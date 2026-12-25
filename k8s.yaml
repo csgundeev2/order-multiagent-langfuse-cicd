@@ -42,7 +42,7 @@ spec:
     spec:
       containers:
       - name: app
-        image: csgundees/order-multiagent
+        image: csgundees/order-multiagent:86aa5a6c8351594ff17d80760c4808f2351800c3
         # image: csgundees/order-multiagent:55bf2e50e852f69fab1bfbcb545b6a407cc4d9f6
         imagePullPolicy: Always
 
